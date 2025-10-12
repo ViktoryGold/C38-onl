@@ -10,7 +10,8 @@ public class Lesson_2 {
        //checkNumber();
        //determineTemperature();
        //getSquare();
-       getSequence();
+       //getSequence();
+       getNumber();
    }
     //Ввести в консоли любое число от 1 до 12. В зависимости от введенного числа вывести в
     //Консоль соответствующую пору года по номеру месяца. При возможности использовать switch
@@ -112,7 +113,18 @@ public class Lesson_2 {
     //программа суммирует все числа от 1 до введенного пользователем числа. Для ввода
     //числа воспользуйтесь классом Scanner. Сделать проверку, чтобы пользователь не мог
     //ввести некорректные данные
-   public static void
-
-
+   public static void getNumber(){
+       Scanner scanner = new Scanner(System.in);
+       System.out.println("Введите любое целое положительное число: ");
+       int z = scanner.nextInt();
+       if (z >= 0){
+           for (int w = 1, q = 1; q < z; q++) {
+               w += q;
+               System.out.println(w);
+           }
+       }
+       else {
+               System.out.println("Вы ввели число не удовлетворяющее условиям ввода");
+           }
+   }
 }
